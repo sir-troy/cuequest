@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cuequest.useful-indeed.com/sitemap.xml
